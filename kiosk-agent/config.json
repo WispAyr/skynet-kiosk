@@ -1,0 +1,10 @@
+{
+  "kioskId": "pavilion-1",
+  "kioskName": "Pavilion Screen 1",
+  "hubUrl": "ws://192.168.195.33:3750",
+  "hubToken": "skynet-kiosk-token-2025",
+  "heartbeatInterval": 30000,
+  "browserPath": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+  "defaultUrl": "http://192.168.195.33:3400/pavilion/promo-carousel.html",
+  "kioskMode": true
+}
